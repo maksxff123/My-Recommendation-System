@@ -18,6 +18,6 @@ A Streamlit app using Cosine Similarity and TMDB API integration to deliver real
 3. `ratings.csv`: User ratings for the movies (used to calculate the average score).
 
 # How to run it
-2. Install the libraries we need by running:
+1. Install the libraries we need by running:
    ```bash
    pip install streamlit pandas scikit-learn requests
