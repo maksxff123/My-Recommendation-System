@@ -20,4 +20,4 @@ A Streamlit app using Cosine Similarity and TMDB API integration to deliver real
 # How to run it
 1. Install the libraries we need by running:
    ```bash
-   pip install streamlit pandas scikit-learn requests
+   pip install pandas numpy seaborn matplotlib scikit-learn
