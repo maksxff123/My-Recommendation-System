@@ -16,8 +16,3 @@ A Streamlit app using Cosine Similarity and TMDB API integration to deliver real
 1. `app.py`: The main Python code.
 2. `movies.csv`: A list of movie titles and genres.
 3. `ratings.csv`: User ratings for the movies (used to calculate the average score).
-
-# How to run it
-1. Install the libraries we need by running:
-   ```bash
-   pip install pandas numpy seaborn matplotlib scikit-learn
