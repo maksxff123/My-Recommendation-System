@@ -58,7 +58,7 @@ def get_recommendations(title, n=5):
 
 # Function to fetch posters from TMDB API
 def get_movie_poster(movie_title):
-    api_key = "fec2022b69a845c8c0ef006ee5ef51d1"
+    api_key = "Your api key"
 
     # Remove the year from title (e.g., "Toy Story (1995)" -> "Toy Story") for better API searching
     clean_title = re.sub(r'\s\(\d{4}\)', '', movie_title).strip()
